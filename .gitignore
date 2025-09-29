@@ -1,0 +1,82 @@
+# WordPress wp-content .gitignore
+
+# Uploads directory (contains user-uploaded files)
+uploads/
+
+# Cache directories
+cache/
+w3tc-config/
+wp-rocket-config/
+
+# Plugin and theme update backups
+backup-*/
+upgrade/
+
+# Temporary files
+tmp/
+temp/
+
+# Log files
+*.log
+logs/
+
+# Database backups
+*.sql
+*.sql.gz
+
+# WordPress specific files
+wp-config.php
+.htaccess
+
+# Plugin specific ignores
+advanced-custom-fields-pro/
+jetpack/
+mailpoet/
+tiktok-for-business/
+woo-best-seller-flags/
+woocommerce/
+woocommerce-services/
+wp-all-import-pro/
+wpai-woocommerce-add-on/
+
+# Theme specific ignores (keep your custom themes)
+# twentytwentyfour/
+# twentytwentythree/
+# twentytwentytwo/
+
+# Jetpack specific
+jetpack-waf/
+
+# MailPoet specific
+mailpoet/
+
+# WooCommerce specific
+wc-logs/
+woocommerce_uploads/
+
+# WP All Import specific
+wpallimport/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node modules (if using build tools)
+node_modules/
+npm-debug.log*
+
+# Composer (if using)
+vendor/
+composer.lock
